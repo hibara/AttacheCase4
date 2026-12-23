@@ -19,7 +19,7 @@ AttachéCase4 is focusing on using daily, simplicity and simple operability of a
 
 ### Windows
 
-<https://github.com/hibara/AttacheCase3/releases>
+<https://github.com/hibara/AttacheCase4/releases>
 
 ## Just 3-step to encryption of files
 
@@ -62,7 +62,7 @@ In the [RFC2898](https://tools.ietf.org/html/rfc2898), based on the "PKCS # 5 Pa
 ## Web site
 
 This repository ( AttacheCase3/installer/Archives/ ), or my web site below.  
-<https://hibara.org/software/attachecase/>
+<https://hibara.jp/en/software/attachecase/>
 
 ## Open source （ license ）
 
