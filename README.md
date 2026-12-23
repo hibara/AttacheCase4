@@ -61,7 +61,7 @@ In the [RFC2898](https://tools.ietf.org/html/rfc2898), based on the "PKCS # 5 Pa
 
 ## Web site
 
-This repository ( AttacheCase3/installer/Archives/ ), or my web site below.  
+The [Releases page](https://github.com/hibara/AttacheCase4/releases) of this repository, or my web site below.  
 <https://hibara.jp/en/software/attachecase/>
 
 ## Open source （ license ）
